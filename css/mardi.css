@@ -1,0 +1,92 @@
+/* ===========================
+   MARDI CINÉ PAGE STYLES
+   =========================== */
+
+/* HERO */
+.mardi-hero {
+  position: relative;
+  height: 80vh;
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.mardi-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(0.6) hue-rotate(90deg) saturate(0.3) brightness(0.55);
+}
+
+.mardi-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 26, 20, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mardi-hero-title {
+  font-size: clamp(52px, 9vw, 80px);
+  text-align: center;
+  text-shadow: 0 2px 40px rgba(0,0,0,0.5);
+}
+
+/* INTRO */
+.mardi-intro {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  opacity: 0.88;
+}
+
+/* COUNTDOWN */
+.countdown-wrapper {
+  margin-top: 48px;
+  text-align: center;
+}
+
+.countdown-text {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 400;
+  opacity: 0.6;
+  line-height: 1.5;
+}
+
+/* EVENTS GRID */
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.event-col { padding: 20px 0; }
+
+/* CTA */
+.mardi-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 4vw, 36px);
+  font-style: italic;
+  color: var(--terre);
+  transition: opacity var(--transition);
+}
+
+.mardi-cta svg { transition: transform var(--transition); }
+.mardi-cta:hover { opacity: 0.8; }
+.mardi-cta:hover svg { transform: translateX(4px); }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .mardi-hero { height: 55vh; }
+  .mardi-hero-title { font-size: 44px; }
+  .events-grid { grid-template-columns: 1fr; gap: 40px; }
+  .countdown-text { font-size: 20px; }
+}

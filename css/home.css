@@ -1,0 +1,146 @@
+/* ===========================
+   HOME PAGE STYLES
+   =========================== */
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 140px 48px 80px;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin-left: 48px;
+}
+
+.hero-sub {
+  font-family: var(--font-body);
+  font-size: 15px;
+  opacity: 0.65;
+  margin-top: 0;
+}
+
+.arrow-down {
+  margin-top: 48px;
+  display: inline-block;
+  transition: opacity 1000ms ease;
+}
+
+/* PHOTO SECTION */
+.photo-section {
+  padding-top: 0;
+  padding-bottom: 80px;
+}
+
+.photo-container {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 80px;
+}
+
+.photo-pose img {
+  width: 500px;
+  max-width: 100%;
+}
+
+/* WHY SECTION */
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr 1px 1fr;
+  gap: 0 40px;
+  align-items: start;
+}
+
+.why-col { padding: 0 20px; }
+
+.why-divider {
+  width: 1px;
+  height: 100%;
+  min-height: 120px;
+  background: var(--bois);
+  opacity: 0.3;
+  align-self: stretch;
+}
+
+/* MENU PREVIEW */
+.menu-preview-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+  color: var(--creme);
+  transition: color var(--transition);
+}
+
+.menu-preview-title:hover { color: var(--terre); }
+
+.menu-arrow {
+  transition: transform var(--transition);
+}
+
+.menu-preview-title:hover .menu-arrow { transform: translateX(4px); }
+
+.menu-preview-grid {
+  display: grid;
+  grid-template-columns: 55% 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.menu-featured .photo-pose img {
+  width: 100%;
+}
+
+.menu-side {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.menu-side-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(140, 115, 85, 0.2);
+}
+
+.menu-side-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* HORAIRES */
+.horaires-section { text-align: center; }
+
+.horaires-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.horaires-link {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-style: italic;
+  color: var(--terre);
+  transition: opacity var(--transition);
+}
+
+.horaires-link:hover { opacity: 0.75; text-decoration: underline; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero { padding: 120px 20px 60px; }
+  .hero-content { margin-left: 0; }
+  .photo-container { justify-content: center; padding-right: 0; }
+  .why-grid { grid-template-columns: 1fr; gap: 32px; }
+  .why-divider { display: none; }
+  .why-col { padding: 0; }
+  .menu-preview-grid { grid-template-columns: 1fr; gap: 32px; }
+}

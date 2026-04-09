@@ -1,0 +1,124 @@
+/* ===========================
+   À PROPOS PAGE STYLES
+   =========================== */
+
+/* HERO */
+.apropos-hero {
+  position: relative;
+  height: 70vh;
+  min-height: 480px;
+  overflow: hidden;
+}
+
+.apropos-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.2) contrast(1.05) saturate(0.85);
+}
+
+.apropos-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(28,26,20,0.75) 30%, rgba(28,26,20,0.1) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 60px 80px;
+}
+
+.apropos-hero-title {
+  max-width: 500px;
+  line-height: 1.1;
+}
+
+/* LE LIEU */
+.lieu-grid {
+  display: grid;
+  grid-template-columns: 65% 35%;
+  gap: 60px;
+  align-items: start;
+}
+
+.facts-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.facts-list li {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.8;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(140, 115, 85, 0.15);
+}
+
+.facts-list li:last-child { border-bottom: none; }
+
+.sep-wave-container { margin: 48px 0; }
+
+/* CINÉMA */
+.cine-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.cine-text { padding: 20px 0; }
+
+.cine-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 28px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-style: italic;
+  color: var(--terre);
+  transition: opacity var(--transition);
+}
+
+.cine-cta svg { transition: transform var(--transition); }
+.cine-cta:hover { opacity: 0.75; }
+.cine-cta:hover svg { transform: translateX(3px); }
+
+/* CITATIONS */
+.citations-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.citation {
+  padding: 32px 0 32px 24px;
+  border-left: 3px solid var(--terre);
+  margin-bottom: 32px;
+}
+
+.citation:last-child { margin-bottom: 0; }
+
+.citation-text {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.9;
+  opacity: 0.85;
+  margin-top: 8px;
+  quotes: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .apropos-hero { height: 50vh; }
+  .apropos-hero-overlay { padding: 32px 20px; }
+  .lieu-grid { grid-template-columns: 1fr; gap: 36px; }
+  .cine-grid { grid-template-columns: 1fr; gap: 36px; }
+  .citations-container { padding: 0; }
+}
